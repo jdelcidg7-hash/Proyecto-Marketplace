@@ -1,0 +1,16 @@
+# Backend (Python)
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+
+# Frontend (Flutter)
+.dart_tool/
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
